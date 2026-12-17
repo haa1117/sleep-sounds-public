@@ -13,6 +13,7 @@ Flutter · Dart · Provider · just_audio · just_audio_background · Firebase
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Audio](https://img.shields.io/badge/Audio-just__audio-7C4DFF)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -40,6 +41,14 @@ This portfolio describes the engineering of a background sound player. It does *
 ## Platforms
 
 The released app is **Android only** on Google Play (minimum SDK 26). The Flutter tree includes iOS-oriented configuration, but there is no App Store listing in the release settings and this repository does not claim an iOS launch.
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Sleep Sounds](https://futurewatch.co/contact?type=product&ref=sleep-sounds) or email [hassanalialvi1117@gmail.com](mailto:hassanalialvi1117@gmail.com). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
